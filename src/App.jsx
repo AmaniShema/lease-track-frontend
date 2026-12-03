@@ -11,6 +11,8 @@ import Dashboard from './pages/Dashboard';
 import Properties from './pages/Properties';
 import Landlords from './pages/Landlords';
 import Tenants from './pages/Tenants';
+import Leases from './pages/Leases';
+import RentPayments from './pages/RentPayments';
 
 const PlaceholderPage = ({ title }) => (
   <div className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
@@ -70,8 +72,8 @@ export default function App() {
               <Route path="/properties" element={<Properties />} />
               <Route path="/landlords" element={<Landlords />} />
               <Route path="/tenants" element={<Tenants />} />
-              <Route path="/leases" element={<PlaceholderPage title="Leases Management" />} />
-              <Route path="/payments" element={<PlaceholderPage title="Rent Payments" />} />
+              <Route path="/leases" element={<Leases />} />
+              <Route path="/payments" element={<RentPayments />} />
             </Routes>
           </div>
         </main>
